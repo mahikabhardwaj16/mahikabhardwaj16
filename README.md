@@ -28,4 +28,4 @@ AI/ML Engineer passionate about building practical Machine Learning and Generati
 
 ## 📫 Connect with me
 
-- LinkedIn: https://linkedin.com/in/YOUR-LINK
+- LinkedIn: www.linkedin.com/in/mahika-bhardwaj-778a84266
